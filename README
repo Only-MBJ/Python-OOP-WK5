@@ -1,0 +1,27 @@
+# Python OOP Assignments 🐍
+
+This repository contains two beginner-friendly assignments that demonstrate **Object-Oriented Programming (OOP)** concepts in Python.
+
+---
+
+## 📘 Assignment 1: Design Your Own Class
+- Created a **Smartphone** class with attributes and methods.
+- Added a **Smartwatch** class that inherits from Smartphone.
+- Demonstrated:
+  - Constructors (`__init__`)
+  - Methods
+  - Inheritance
+  - Method Overriding (Polymorphism)
+
+---
+
+## 🎭 Assignment 2: Polymorphism Challenge
+- Created a base **Vehicle** class with a `move()` method.
+- Defined different classes (`Car`, `Plane`, `Boat`) that override `move()` with unique behavior.
+- Demonstrated **polymorphism** by looping through different vehicle objects.
+
+---
+
+## 🛠️ Technologies Used
+- Python 3.x
+- Object-Oriented Programming concepts
